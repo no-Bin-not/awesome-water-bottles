@@ -1,0 +1,10 @@
+.cards {
+    border: 2px solid yellow;
+    border-radius: 20px;
+    padding: 20px;
+    width: 180px;
+    text-align: left;
+}
+img{
+    width: 150px;
+}
